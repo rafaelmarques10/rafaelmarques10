@@ -106,14 +106,6 @@ Desenvolvedor com **14+ anos de experiência** em desenvolvimento web full-stack
 
 ---
 
-## 📊 Estatísticas
-
-![Rafael's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rafaelmarques10&show_icons=true&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelmarques10&layout=compact&theme=dark)
-
----
-
 ## 🚀 O que faço
 
 ✅ Desenvolvimento de aplicações web robustas e escaláveis  
