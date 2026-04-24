@@ -2,7 +2,7 @@
 
 **Senior Full-Stack PHP Developer | Backend Specialist | PostgreSQL & Database Architecture**
 
-Desenvolvedor com **13+ anos de experiência** em desenvolvimento web full-stack, especializado em backend robusto com PHP, arquitetura de bases de dados e otimização de performance. Certificado como **PHP Zend Certified Engineer** com sólida formação em Business Intelligence e DevOps.
+Desenvolvedor com **14+ anos de experiência** em desenvolvimento web full-stack, especializado em backend robusto com PHP, arquitetura de bases de dados e otimização de performance. Certificado como **PHP Zend Certified Engineer** com sólida formação em Business Intelligence e DevOps.
 
 ---
 
