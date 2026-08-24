@@ -2,7 +2,7 @@
 
 **Senior Full-Stack PHP Developer | Backend Specialist | PostgreSQL & Database Architecture**
 
-Desenvolvedor com **14+ anos de experiência** em desenvolvimento web full-stack, especializado em backend robusto com PHP, arquitetura de bases de dados e otimização de performance. Certificado como **PHP Zend Certified Engineer** com sólida formação em Business Intelligence e DevOps.
+Desenvolvedor Full Stack Sênior com 15+ anos entregando sistemas corporativos de missão crítica para a Administração Pública Federal e o setor privado, com domínio de PHP, Laravel, Vue.js e PostgreSQL. Histórico comprovado de arquitetura de soluções, testes automatizados e DevOps (Docker, CI/CD, SonarQube) em projetos de alta disponibilidade e rastreabilidade. Experiência sólida em arquiteturas backend escaláveis, integração de APIs e microsserviços, testes automatizados e containerização com Docker. Em formação complementar em Engenharia de IA Aplicada (LLMs, RAG, Agentes de IA)..
 
 ---
 
@@ -40,7 +40,7 @@ Desenvolvedor com **14+ anos de experiência** em desenvolvimento web full-stack
 ## 🏢 Experiência Profissional
 
 ### **Senior Full-Stack PHP Developer** @ Global Hitss
-**Jun/2021 – Presente**
+**Jun/2021 – Jun/2026**
 - Desenvolvimento de aplicações web com **PHP 7.4, Laravel, Docker, Nginx**
 - Implementação de **testes automatizados (PHPUnit)** e integração contínua (Jenkins)
 - Modelagem e otimização de base de dados **PostgreSQL**
@@ -72,6 +72,7 @@ Desenvolvedor com **14+ anos de experiência** em desenvolvimento web full-stack
 ## 🎓 Formação & Certificações
 
 ### Educação
+- **Pós-Graduação em Engenharia de IA Aplicada** – UNIPDS (cursando, conclusão prevista 2027)
 - **MBA em Business Intelligence** — Faculdades AVM (2019)
 - **Bacharel em Sistemas de Informação** — Anhanguera FACNET (2011)
 
@@ -95,7 +96,7 @@ Desenvolvedor com **14+ anos de experiência** em desenvolvimento web full-stack
 - **Banco de Dados**: Migrations, otimização de queries, índices, modelagem relacional, PL/SQL
 - **Qualidade de Código**: PHPUnit, SonarQube, integração contínua, code review
 - **Metodologias**: SCRUM, RUP
-- **Liderança**: Mentoring técnico, documentação, treinamento de equipes
+- **Liderança**: Mentoria técnica, documentação, treinamento de equipes
 
 ---
 
